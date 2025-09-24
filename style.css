@@ -1,0 +1,45 @@
+h1{
+    text-align: center;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+textarea{
+    display: flex;
+    margin: 0 auto;
+    width: 60%;
+    height: 200px;
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    top: 50px;
+    bottom: 40px;
+    border: 2px solid #ccc;
+    box-shadow: 2px 2px 12px #aaa;
+    resize: none;
+}
+
+body{
+    background-color: burlywood;
+    font-family: Arial, sans-serif;
+}
+
+button{
+    display: flex;
+    margin: 0 auto;
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    position: relative;
+    top: 70px;
+
+    box-shadow: 2px 2px 12px #aaa;
+}
